@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GradeLoop Student Submission has moved</title>
+<meta name="robots" content="noindex">
+<script>
+(function () {
+  var NEW = 'https://gradeloop.github.io/GradeLoop-Student-Submission/';
+  var OLD = '/GradeBridge-Student-Submission/';
+  var p = location.pathname;
+  var rest = p.indexOf(OLD) === 0 ? p.slice(OLD.length) : '';
+  var to = NEW + rest + location.search + location.hash;
+  location.replace(to);
+  window.__to = to;
+})();
+</script>
+<style>
+body { font-family: system-ui, sans-serif; max-width: 40rem; margin: 4rem auto; padding: 0 1rem; line-height: 1.5; color: #1e2952; }
+a { color: #1d4ed8; font-weight: 600; }
+</style>
+</head>
+<body>
+<h1>The app has moved</h1>
+<p>The Student Submission app is now the <strong>GradeLoop Student Submission app</strong>, at a new address:</p>
+<p><a id="go" href="https://gradeloop.github.io/GradeLoop-Student-Submission/">https://gradeloop.github.io/GradeLoop-Student-Submission/</a></p>
+<p>If this page does not move on by itself, follow the link. Update any bookmark you have.</p>
+<script>if (window.__to) document.getElementById('go').href = window.__to;</script>
+</body>
+</html>
